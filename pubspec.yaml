@@ -1,0 +1,43 @@
+name: nemo_controls
+description: A new Flutter project.
+version: 1.0.2+3
+
+environment:
+  sdk: ">=2.19.0 <4.0.0" 
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core UI and Utilities
+  cupertino_icons: ^1.0.6
+  
+  # Data Visualization (Gauges)
+  syncfusion_flutter_gauges: ^25.2.3 
+  
+  # Control Input (Joysticks)
+  flutter_joystick: ^0.2.2 
+  
+  # Video Streaming (WebRTC)
+  flutter_webrtc: ^1.2.0 
+  
+  # HTTP Requests (Connection Checks/Signaling)
+  http: ^1.2.1
+  
+  # ✅ Classic Bluetooth Serial (HC-05 support)
+  flutter_bluetooth_serial: ^0.4.0
+  
+  # ✅ Permission Handler (REQUIRED for Android 12+)
+  permission_handler: ^11.3.1
+
+  # ✅ Network Connectivity
+  connectivity_plus: ^6.0.3
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
